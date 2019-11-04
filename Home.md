@@ -10,4 +10,4 @@ Legacy documentation can still be found on the SourceForge wiki at:
 
 # Rehearsal Player
 
-The Rehearsal Player is a Magic Lantern application that will play back a Digital Workprint using the Open Inventor mastering target. For more information, pleas see xxx.
+The Rehearsal Player is a Magic Lantern application that will play back a Digital Workprint using the Open Inventor mastering target. For more information, pleas see the [Rehearsal Player](https://github.com/magic-lantern-studio/mle-players/wiki/Rehearsal-Player) wiki page.
