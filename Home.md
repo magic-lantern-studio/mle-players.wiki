@@ -7,3 +7,7 @@ Additional Magic Lantern Studio Organization documentation can be found on the [
 Legacy documentation can still be found on the SourceForge wiki at:
 
 [SourceForge Project Wiki](https://sourceforge.net/p/wz-mle/mlewiki/Main_Page/)
+
+# Rehearsal Player
+
+The Rehearsal Player is a Magic Lantern application that will play back a Digital Workprint using the Open Inventor mastering target. For more information, pleas see xxx.
