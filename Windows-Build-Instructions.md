@@ -28,18 +28,18 @@ This section identifies dependencies for building the Magic Lantern Rehearsal Pl
 
 1. **Microsoft Visual Studio 2022** is installed. 
 2. Version 4.0.0 of **Coin 3D** is built and installed. The patches from Wizzer Works must be applied.
-    * Instructions assume that the installation directory is _M:\Coin3D_.
+    * Instructions assume that the installation directory is _C:\Coin3D_.
     * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. Note that the Rehearsal Player will be bound to the GNU General Public License if built with Coin3D. Alternative options are currently being investigated.
     * The most recent version can be found at [Coin 4.0.0 Build Instructions for Windows](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Windows).
-    * To build the source, use _cmake _instructions. 
+    * To build the source, use _cmake_ instructions. 
 3. Version 1.6.2 of **SoWin** is built and installed. The patches from Wizzer Works must be applied. 
-    * Instructions assume that the installation directory is _M:\Coin3D_. 
+    * Instructions assume that the installation directory is _C:\Coin3D_. 
     * The most recent version can be found at [SoWin 1.6.2 Build Environment](https://github.com/magic-lantern-studio/sowin/wiki/SoWin-1.6.2-Build-Environment). 
-    * To build the source, use _cmake _instructions. 
+    * To build the source, use _cmake_ instructions. 
 4. Version 1.8.0 of **simage** is built and installed. 
-    * Instructions assume that the installation directory is _M:\Coin3D_. 
+    * Instructions assume that the installation directory is _C:\Coin3D_. 
     * The most recent version can be found at [simage 1.8.x Build Instructions for Wndows](https://github.com/magic-lantern-studio/simage/wiki/simage-1.8.x-Build-Instructions-for-Windows). 
-    * To build the source, use _cmake _instructions.
+    * To build the source, use _cmake_ instructions.
 5. Version 3.15.0 of **FreeImage**
     * Instructions assume that the installation directory is _M:\FreeImage_. 
     * The most recent version can be found at https://github.com/magic-lantern-studio/freeimage. 
@@ -82,7 +82,7 @@ Set the **MLEDEV_DWP** variable to the development directory where the Digital W
 
 ### **_COINDIR_ Environment Variable**
 
-Set the **COINDIR** variable to the installation directory for _Coin3D_. For these instructions, use _M:\Coin3D_. 
+Set the **COINDIR** variable to the installation directory for _Coin3D_. For these instructions, use _C:\Coin3D_. 
 
 ### **_FREEIMAGEDIR_ Environment Variable**
 
@@ -94,7 +94,7 @@ Make sure the following paths are part of the **PATH** environment variable.
 
   * _C:\MagicLantern\bin64_
   * _C:\MagicLantern\bin64\rehearsal_
-  * _M:\Coin3d\bin_
+  * _C:\Coin3d\bin_
 
 ## Details
 
@@ -106,9 +106,10 @@ To build the Magic Lantern components using Microsoft Visual Studio 2022, use th
 
 These instructions build the Core util libraries for the Magic Lantern Studio tools. 
 
-  * Visual Studio 2017 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc15\mleutil.sln"_
-  * Visual Studio 2010 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc10\mleutil.sln"_ (**Deprecated**)
-  * Visual Studio 2005 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc8\mleutil.sln"_ (**Deprecated**)
+  * Visual Studio 2022 Solution: _"$MLE_HOME\Core\util\win32\build\msvc17\mleutil.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Core\util\win32\build\msvc15\mleutil.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\util\win32\build\msvc10\mleutil.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Core\util\win32\build\msvc8\mleutil.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\util\win32\build\msvc6\MleUtil.dsw"_ (**Obsolete**) 
 
   
@@ -116,8 +117,10 @@ The library components that are built include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**util.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Release) 
-_**utild.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Debug) 
+_**mlutil.lib**_ | _"$MLE_ROOT\lib\tools"_ | Magic Lantern Studio (Release) 
+_**mlutild.lib**_ | _"$MLE_ROOT\lib\tools"_ | Magic Lantern Studio (Debug)
+_**mlutil.lib**_ | _"$MLE_ROOT\lib\rehearsal"_ | Magic Lantern Studio (Release) 
+_**mlutild.lib**_ | _"$MLE_ROOT\lib\rehearsal"_ | Magic Lantern Studio (Debug) 
 
 * * *
 
