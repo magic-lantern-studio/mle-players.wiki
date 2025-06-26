@@ -1,20 +1,23 @@
 This page provides information on the Magic Lantern Rehearsal Player.
 
-The Magic Lantern Rehearsal Player is a tool used to rehearse a Digital Workprint. The user can exercise a Magic Lantern title using the Rehearsal Player without mastering the title to a specific target. The player currently runs on the Microsoft Windows 7 platforms.
+The Magic Lantern Rehearsal Player is a tool used to rehearse a Digital Workprint. The user can exercise a Magic Lantern title using the Rehearsal Player without mastering the title to a specific target. The player currently runs on the following platforms:
+
+* Microsoft Windows 10/11
+* Ubuntu 22.04 LTS 64-bit Linux
 
 # Dependencies
 
 The Rehearsal Player has the following dependencies:
 
-1. Kongsberg SIM's Coin library, version 1.3.1. You can download the library from [Coin3D](https://github.com/coin3d/mle-coin3d).
-2. Kongsberg SIM's SoWin library, version 1.5.0. You can download the library from [Coin3D-SoWin](https://github.com/coin3d/mle-SoWin).
-3. Kongsberg SIM's simage library, version 1.7.0. You can download the library from [Coin3D-simage](https://github.com/coin3d/mle-simage).
-4. FreeImage, version 3.15.0. You can download the library from [FreeImage](http://freeimage.sourceforge.net/).
-5. Microsoft Visual Studio 2010. Note that project workspaces are available for Microsoft Visual Studio 2005 and Visual Studio 6; however, Wizzer Works will no longer support the VC6 tool chain and support for VS 2005 is limited.
+1. Kongsberg SIM's Coin library, version 4.x.x. You can download the library from [coin](https://github.com/magic-lantern-studio/coin).
+2. Kongsberg SIM's SoWin library, version 1.6.2. You can download the library from [sowin](https://github.com/magic-lantern-studio/sowin).
+3. Kongsberg SIM's simage library, version 1.7.0. You can download the library from [simage](https://github.com/magic-lantern-studio/simage).
+4. FreeImage, version 3.15.0. You can download the library from [FreeImage](https://github.com/magic-lantern-studio/freeimage).
+5. Microsoft Visual Studio 2022. Older projects based on previous versions of Visual Studio have been deprecated and are no longer supported.
 
 # Build Instructions
 
-The Rehearsal Player is built upon Silicon Graphics [Open Inventor](http://en.wikipedia.org/wiki/Open_Inventor) technology. It currently uses Kongsberg SIM's [Coin](https://bitbucket.org/Coin3D/coin/wiki/Home) library, an independent implementation of the API.
+The Rehearsal Player is built upon Silicon Graphics [Open Inventor](http://en.wikipedia.org/wiki/Open_Inventor) technology. It currently uses Kongsberg SIM's [Coin](https://github.com/coin3d) libraries, an independent implementation of the API.
 
 ## Coin Build Environment
 
