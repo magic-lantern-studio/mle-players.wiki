@@ -403,9 +403,10 @@ _**Mle3dTextureMapMediaRefd.lib**_ | _"$v\lib64\rehearsal"_ | 3D Texture Map Med
 
 These instructions build the Magic Lantern Stages for the Inventor (Rehearsal) platforms. 
 
-  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc15\MleStages.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc10\MleStages.sln"_ (**Deprecated**)
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc8\MleStages.sln"_ (**Deprecated**)
+  * Visual Studio 2022 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc17\MleStages.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc15\MleStages.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc10\MleStages.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc8\MleStages.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc6\MleStages.dsw"_ (**Obsolete**)
 
   
@@ -413,10 +414,10 @@ The stages that are built for the Magic Lantern Rehearsal Player include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**MleIvStage.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Inventor Stage (Release DLL)
-_**MleIvStage.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor Stage (Release DLL Symbols)
-_**MleIvStaged.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Inventor Stage (Debug DLL)
-_**MleIvStaged.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor Stage (Debug DLL Symbols)
+_**MleIvStage.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Inventor Stage (Release DLL)
+_**MleIvStage.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Inventor Stage (Release DLL Symbols)
+_**MleIvStaged.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Inventor Stage (Debug DLL)
+_**MleIvStaged.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Inventor Stage (Debug DLL Symbols)
 
 * * *
 
@@ -424,9 +425,10 @@ _**MleIvStaged.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor Stage (Debug DLL 
 
 These instructions are used to build the Magic Lantern Rehearsal Player. 
 
-  * Visual Studio 2017 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc15\MlePlayers.sln_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc10\MlePlayers.sln_ (**Deprecated**)
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc8\MlePlayers.sln_ (**Deprecated**)
+  * Visual Studio 2022 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc17\MlePlayers.sln_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc15\MlePlayers.sln_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc10\MlePlayers.sln_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc8\MlePlayers.sln_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Players\rehearsal\build\msvc6\MlePlayers.dsw_ (**Obsolete**) 
 
   
@@ -434,10 +436,10 @@ The executable components that are built for the Magic Lantern SDK include
 
 Executable | Directory Location | Component
 ---------- | ------------------ | ---------
-player.exe | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern Rehearsal Player (Release) 
+player.exe | _"$MLE_ROOT\bin64\rehearsal"_ | Magic Lantern Rehearsal Player (Release) 
 
   
-Note: Make sure that _$MLE_HOME\bin\rehearsal_ is in your environment **PATH**. 
+Note: Make sure that _$MLE_ROOT\bin\rehearsal_ is in your environment **PATH**. 
 
 * * *
 
@@ -445,9 +447,10 @@ Note: Make sure that _$MLE_HOME\bin\rehearsal_ is in your environment **PATH**.
 
 These instructions are used to build the Rehearsal Player as an ActiveX control. 
 
-  * Visual Studio 2017 Solution: _"$MLE_HOME\Players\win32\src\msvc15\RehearsalPlayer.sln_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Players\win32\src\msvc10\RehearsalPlayer.sln_ (**Deprecated**)
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Players\win32\src\msvc8\RehearsalPlayer.sln_ (**Deprecated**)
+  * Visual Studio 2022 Solution: _"$MLE_HOME\Players\win32\src\msvc17\RehearsalPlayer.sln_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Players\win32\src\msvc15\RehearsalPlayer.sln_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Players\win32\src\msvc10\RehearsalPlayer.sln_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Players\win32\src\msvc8\RehearsalPlayer.sln_ (**Obsolete**)
 
 When the ActiveX control is successfully built, the component will be registered with the Windows Registry. 
 
