@@ -117,10 +117,8 @@ The library components that are built include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**mlutil.lib**_ | _"$MLE_ROOT\lib\tools"_ | Magic Lantern Studio (Release) 
-_**mlutild.lib**_ | _"$MLE_ROOT\lib\tools"_ | Magic Lantern Studio (Debug)
-_**mlutil.lib**_ | _"$MLE_ROOT\lib\rehearsal"_ | Magic Lantern Studio (Release) 
-_**mlutild.lib**_ | _"$MLE_ROOT\lib\rehearsal"_ | Magic Lantern Studio (Debug) 
+_**mlutil.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern Studio (Release) 
+_**mlutild.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern Studio (Debug) 
 
 * * *
 
@@ -128,9 +126,10 @@ _**mlutild.lib**_ | _"$MLE_ROOT\lib\rehearsal"_ | Magic Lantern Studio (Debug)
 
 These instructions build the Core math libraries for the Magic Lantern Lantern Rehearsal Player. 
 
-  * Visual Studio 2017 Solution: _"$MLE_HOME\Core\math\win32\build\msvc15\mlmath.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\math\win32\build\msvc10\mlmath.sln"_ (**Deprecated**)
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Core\math\win32\build\msvc8\mlmath.sln"_ (**Deprecated**)
+  * Visual Studio 202 Solution: _"$MLE_HOME\Core\math\win32\build\msvc17\mlmath.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Core\math\win32\build\msvc15\mlmath.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\math\win32\build\msvc10\mlmath.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Core\math\win32\build\msvc8\mlmath.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\math\win32\build\msvc6\mlmath.dsw"_ (**Obsolete**) 
 
   
@@ -138,10 +137,10 @@ The library components that are built for the Magic Lantern Rehearsal Player inc
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**mlmath.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern Studio (Floating-point Release DLL)
-_**mlmath.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio (Floating-point Release Dll Symbols)
-_**mlmathd.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern Studio (Floating-point Debug DLL)
-_**mlmathd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio (Floating-point Debug DLl Symbols)
+_**mlmath.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Magic Lantern Studio (Floating-point Release DLL)
+_**mlmath.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern Studio (Floating-point Release DLL Symbols)
+_**mlmathd.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Magic Lantern Studio (Floating-point Debug DLL)
+_**mlmathd.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern Studio (Floating-point Debug DLL Symbols)
 
 * * *
 
@@ -149,9 +148,10 @@ _**mlmathd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio (Floating
 
 These instructions build the Digital Workprint libraries for the Magic Lantern Rehearsal Player. 
 
-  * Visual Studio 2017 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc15\DWPAccess.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc10\DWPAccess.sln"_ (**Deprecated**)
-  * Visual Studio 2005 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc8\DWPAccess.sln"_ (**Deprecated**)
+  * Visual Studio 2022 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc17\DWPAccess.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc15\DWPAccess.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc10\DWPAccess.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc8\DWPAccess.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc6\DWPAccess.dsw"_ (**Obsolete**) 
 
   
@@ -159,10 +159,10 @@ The library components that are built for the Magic Lantern Rehearsal Player inc
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**DWP.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | DWP SDK library, Magic Lantern Studio (Release DLL) 
-_**DWP.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | DWP SDK library, Magic Lantern Studio (Release DLL Symbols) 
-_**DWPd.dll**_ | _"$MLE_HOME\bin\rehearsal_ | DWP SDK library, Magic Lantern Studio (Debug DLL)
-_**DWPd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | DWP SDK library, Magic Lantern Studio (Debug DLL Symbols)
+_**DWP.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | DWP SDK library, Magic Lantern Studio (Release DLL) 
+_**DWP.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | DWP SDK library, Magic Lantern Studio (Release DLL Symbols) 
+_**DWPd.dll**_ | _"$MLE_ROOT\bin64\rehearsal_ | DWP SDK library, Magic Lantern Studio (Debug DLL)
+_**DWPd.lib**_ | _"$MLE_ROOT\lib46\rehearsal"_ | DWP SDK library, Magic Lantern Studio (Debug DLL Symbols)
 
 
 * * *
@@ -171,9 +171,10 @@ _**DWPd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | DWP SDK library, Magic Lantern St
 
 These instructions build the Magic Lantern SDK Runtime Engine libraries for the Rehearsal Player. 
 
-  * Visual Studio 2017 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc15\MleRT.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc10\MleRT.sln"_ (**Deprecated**)
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc8\MleRT.sln"_ (**Deprecated**)
+  * Visual Studio 2022 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc17\MleRT.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc15\MleRT.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc10\MleRT.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc8\MleRT.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\mlert\win32\build\msvc6\MleRT.dsw"_ (**Obsolete**) 
 
   
@@ -181,10 +182,10 @@ The library components that are built for the Rehearsal Player include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**mlert.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern Runtime Engine (Release DLL)
-_**mlert.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Runtime Engine (Release DLL Symbols)
-_**mlertd.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern Runtime Engine (Debug DLL)
-_**mlertd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Runtime Engine (Debug DLL Symbols)
+_**mlert.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Magic Lantern Runtime Engine (Release DLL)
+_**mlert.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern Runtime Engine (Release DLL Symbols)
+_**mlertd.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Magic Lantern Runtime Engine (Debug DLL)
+_**mlertd.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern Runtime Engine (Debug DLL Symbols)
 
 * * *
 
@@ -192,9 +193,10 @@ _**mlertd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Runtime Engine (D
 
 These instructions build the Magic Lantern Studio Authoring Toolkit for the Inventor platform. 
 
-  * Visual Studio 2017 Solution: _"$MLE_HOME\ATK\win32\build\msvc15\ATK.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\ATK\win32\build\msvc10\ATK.sln"_ (**Deprecated**)
-  * Visual Studio 2005 Solution: _"$MLE_HOME\ATK\win32\build\msvc8\ATK.sln"_ (**Deprecated**)
+  * Visual Studio 2022 Solution: _"$MLE_HOME\ATK\win32\build\msvc17\ATK.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\ATK\win32\build\msvc15\ATK.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\ATK\win32\build\msvc10\ATK.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\ATK\win32\build\msvc8\ATK.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\ATK\win32\build\msvc6\ATK.dsw"_ (**Obsolete**) 
 
   
@@ -202,10 +204,10 @@ The library components that are built include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**mleatk.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern Studio ATK (Release DLL)
-_**mleatk.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio ATK (Release DLL Symbols)
-_**mleatkd.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern Studio ATK (Debug DLL)
-_**mleatkd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio ATK (Debug DLL Symbols)
+_**mleatk.dll**_ | _"$MLE_ROOT\bin\rehearsal"_ | Magic Lantern Studio ATK (Release DLL)
+_**mleatk.lib**_ | _"$MLE_ROOT\lib\rehearsal"_ | Magic Lantern Studio ATK (Release DLL Symbols)
+_**mleatkd.dll**_ | _"$MLE_ROOT\bin\rehearsal"_ | Magic Lantern Studio ATK (Debug DLL)
+_**mleatkd.lib**_ | _"$MLE_ROOT\lib\rehearsal"_ | Magic Lantern Studio ATK (Debug DLL Symbols)
 
 * * *
 
@@ -213,16 +215,10 @@ _**mleatkd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio ATK (Debu
 
 These instructions discuss how to build the Properties and Digital Workprints for Magic Lantern SDK. 
 
-  1. Open a shell that is compatible with the Wizzer Works development environment (e.g. Cygwin bash). 
-  2. cd _$MLE_HOME\Parts\props\win32_
-  3. make install 
-
-OR 
-
   1. cd _$MLE_HOME\build\win32_
-  2. msbuild build.msvc8.proj /t:BuildProperties32 
+  2. msbuild build.msvc17.proj /t:BuildProperties64 
 
-This distributes the props header files to _"$MLE_HOME\include\mle"_ and the props workprint files to _"$MLE_HOME\include\workprints"_. 
+This distributes the props header files to _"$MLE_ROOT\include\mle"_ and the props workprint files to _"$MLE_ROOT\include\workprints"_. 
 
 * * *
 
