@@ -14,6 +14,7 @@ The Rehearsal Player has the following dependencies:
 3. Kongsberg SIM's simage library, version 1.7.0. You can download the library from [simage](https://github.com/magic-lantern-studio/simage).
 4. FreeImage, version 3.15.0. You can download the library from [FreeImage](https://github.com/magic-lantern-studio/freeimage).
 5. Microsoft Visual Studio 2022. Older projects based on previous versions of Visual Studio have been deprecated and are no longer supported.
+6. Ubuntu 22.04 LTS 64-bit Linux
 
 # Build Instructions
 
