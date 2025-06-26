@@ -22,7 +22,7 @@ The Rehearsal Player is built upon Silicon Graphics [Open Inventor](http://en.wi
 
 ## Coin Build Environment
 
-Wizzer Works has made some minor modifications to the Coin implementation to facilitate new UI components, SoTransformer2Dragger and SoTransformer2Manip. A patch identifying these modifications for version 3.1.3 of the Coin library will soon be available. For now, the modifications can be tracked here:
+Wizzer Works has made some minor modifications to the Coin implementation to facilitate new UI components, SoTransformer2Dragger and SoTransformer2Manip. A patch identifying these modifications for version 4.x.x of the Coin library will soon be available. For now, the modifications have been captured in the **magiclantern** branch and can be tracked here:
 
 * [Coin 4.0.0 Modifications](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Modifications)
 * [Building Coin](https://github.com/magic-lantern-studio/mle-documentation/wiki/Building-Coin)
