@@ -16,3 +16,13 @@ The Release **player_wix_package.msi** file will be found in the _%MLE_HOME%\Pla
 ### Install player Release Package
 
 TBD
+
+## Build player Debug Package
+
+Select the Debug configuration in Visual Studio 2022 MlePlayers Solution. Build the package by right-clicking on the _player_wix_package_ Visual Studio 2022 project and selecting **Build**. The player executable will be built and the artifacts will be placed into the MSI package.
+
+The Debug **player_wix_package.msi** file will be found in the _%MLE_HOME%\Players\rehearsal\build\msvc17\player_wix_package\bin\x64\Debug\en-US directory.
+
+### Install player Debug Package
+
+TBD
