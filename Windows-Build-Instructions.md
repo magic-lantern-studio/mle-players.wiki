@@ -11,7 +11,6 @@ This page discusses how to build the Magic Lantern Rehearsal Player for Microsof
   * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
   * [Build the Magic Lantern Authoring Toolkit (ATK)](#build-the-magic-lantern-authoring-toolkit-(atk))
   * [Build the Magic Lantern SDK Properties Distribution](#build-the-magic-lantern-sdk-properties-distribution)
-  * [Rehearsal Player Dependency Workaround](#rehearsal-player-dependency-workaround)
   * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
   * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
   * [Build the Magic Lantern SDK Behavior Packages](#build-the-magic-lantern-sdk-behavior-packages)
@@ -219,31 +218,6 @@ These instructions discuss how to build the Properties and Digital Workprints fo
   2. msbuild build.msvc17.proj /t:BuildProperties64 
 
 This distributes the props header files to _"$MLE_ROOT\include\mle"_ and the props workprint files to _"$MLE_ROOT\include\workprints"_. 
-
-* * *
-
-### **Rehearsal Player Dependency Workaround**
-
-**NOTE**: There are some dependency issues with building the Roles, Sets and Stages for the Rehearsal Player platform. This affects steps building the Magic Lantern Parts on Windows. Essentially, there is a circular dependency chain: 
-
-  * Mle2dRole[d].dll "depends on" Mle2dSet[d].lib 
-  * Mle2dSet[d].dll "depends on" MleIvStage[d].lib and Mle2dRole[d].lib 
-  * Mle3dSet[d].dll "depends on" MleIvStage[d].lib 
-  * MleIvStage[d].dll "depends on" Mle2dRole[d].lib and Mle2dSet[d].lib and Mle3dSet[d].lib 
-
-To break this dependency chain, we need to generate the .lib files independently of when the .dll files are built. 
-
-**Using MSBuild**
-
-  1. cd _$MLE_HOME\build\win32_
-  2. msbuild build.msvc17.proj /t:_processStage64
-  3. msbuild build.msvc17.proj /t:_processRoles64
-  4. msbuild build.msvc17.proj /t:BuildRehearsalSets64
-
->[!Note]
-> To use msbuild or lib.exe, you will need to open a terminal which initializes the Visual Studio environment.
-> For example, there should be a menu item for Visual Studio 2022 entitled "x64 Native Tools Command Prompt for VS 2017"
-> that will open a terminal for the x64 build environment using the tools provided by VS 2022.
 
 * * *
 
