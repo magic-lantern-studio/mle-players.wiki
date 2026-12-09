@@ -33,4 +33,4 @@ Instructions for building the Rehearsal Player for the Microsoft Windows platfor
 
 ## Linux Platform
 
-TBD - Coming Soon
+Instructions for building the Rehearsal Player for the Linux platform with CMake can be found on the [CMake Build Instructions](CMake-Build-Instructions) wiki page.
