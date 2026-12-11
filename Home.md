@@ -15,3 +15,12 @@ Legacy documentation can still be found on the SourceForge wiki at:
 # Rehearsal Player
 
 The Rehearsal Player is a Magic Lantern application that will play back a Digital Workprint using the Open Inventor mastering target. For more information, please see the [Rehearsal Player](https://github.com/magic-lantern-studio/mle-players/wiki/Rehearsal-Player) wiki page.
+
+# Unit Tests
+
+Unit tests for Ubuntu 24.04 LTS 64-bit:
+<a href="https://github.com/magic-lantern-studio/mle-players/actions/workflows/unit-tests-ubuntu-24.04.yml">
+  <img src="https://github.com/magic-lantern-studio/mle-players/actions/workflows/unit-tests-ubuntu-24.04.yml/badge.svg" alt="Unit Tests Ubuntu 24.04">
+</a>
+
+See [Unit Tests](Unit-Tests) for what the tests check and how to run them.
