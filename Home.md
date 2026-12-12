@@ -6,6 +6,10 @@ This wiki provides user and developer documentation for the Magic Lantern player
 
 Additional Magic Lantern Studio Organization documentation can be found on the [web site](https://magic-lantern-studio.github.io).
 
+## API Reference
+
+The [API reference](https://magic-lantern-studio.github.io/mle-players/) describes the interface of the Rehearsal Player ActiveX control. It is also available as Unix manual pages.
+
 ## Legacy Documentation [Deprecated]
 
 Legacy documentation can still be found on the SourceForge wiki at:
